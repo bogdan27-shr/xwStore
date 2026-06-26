@@ -1,0 +1,17 @@
+@use './fonts.scss';
+
+:root{
+  --black : #121214;
+}
+
+body{
+  margin: 0;
+
+  *{
+    box-sizing: border-box;
+  }
+}
+.contForAll{
+  max-width: 1920px;
+  margin: 0 auto;
+}

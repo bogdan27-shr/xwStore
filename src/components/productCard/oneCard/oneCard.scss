@@ -1,0 +1,44 @@
+.oneCard{
+  width: calc((100% - 90px) / 4);
+
+  .imgInCard{
+    position: relative;
+
+    img{
+      max-width: 318px;
+      cursor: pointer;
+    }
+  
+    .favoritesIconInCard{
+      width: 19px;
+      height: 18px;
+      position: absolute;
+      top: 33px;
+      right: 25px;
+  
+      &:hover{
+        cursor: pointer;
+      }
+    }
+  }
+
+  .cardInfo{
+    .titleCard{
+      font-family: 'rfDewiBold';
+      margin: 0;
+      line-height: 28px;
+      color: #000000;
+      font-size: 19px;
+      margin-bottom: 3px;
+      display: inline-block;
+      cursor: pointer;
+    }
+
+    .priceinCard{
+      color: #3C3C3C;
+      font-family: 'rfDewiRegular';
+      line-height: 20px;
+      font-size: 18px;
+    }
+  }
+}

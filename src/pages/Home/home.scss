@@ -1,0 +1,46 @@
+@use '../../styles/mixins.scss' as mainStyle;
+
+main{
+  padding: 50px 0 120px;
+  
+  .contForAll{
+    .contBan{
+      border-radius: 7px;
+      width: 1540px;
+      margin: 0 auto;
+    }
+
+    .contCategory{
+      width: 1362px;
+      margin: 80px auto 0;
+      
+      .categoryHead{
+        @include mainStyle.flex-center;
+        justify-content: space-between;
+
+        h4{
+          margin: 0;
+          font-family: 'rfDewiBlack';
+          line-height: 42px;
+          font-size: 33px;
+          color: var(--black);
+        }
+
+        .showMoreHome{
+          color: #000000;
+          font-family: 'rfDewiUltraBold';
+          line-height: 23px;
+          text-decoration: underline;
+          font-size: 21px;
+          @include mainStyle.flex-center;
+          gap: 10px;
+
+          img{
+            width: 7px;
+            margin-top: 7px;
+          }
+        }
+      }
+    }
+  }
+}

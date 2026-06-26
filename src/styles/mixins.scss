@@ -1,0 +1,221 @@
+@mixin flex-center{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+@mixin flex-column{
+  display: flex;
+  flex-direction: column;
+}
+
+
+@mixin banners{
+  width: 100%;
+  height: 630px;
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 98px 90px;
+  border-radius: 7px;
+
+  .leftSecBan{
+    width: 570px;
+
+    h2{
+      color: #171819;
+      margin: 0;
+      font-size: 96px;
+      font-family: 'rfDewiUltraBold';
+      line-height: 101%;
+    }
+
+    p{
+      font-family: 'rfDewiRegular';
+      margin: 0;
+      color: #171819;
+      font-size: 23px;
+      display: inline-block;
+      margin-top: 19px;
+    }
+
+    .btnBanner{
+      margin-top: 20px;
+      @include flex-center;
+      width: 251px;
+      background-color: #171819;
+      font-family: 'rfDewiUltraBold';
+      color: #FFFFFF;
+      border-radius: 5px;
+      padding: 23px 27px 28px;
+      font-size: 23px;
+      text-decoration: none;
+      gap: 23px;
+
+      img{
+        width: 9px;
+        margin-top: 10px;
+      }
+    }
+
+    .paginBan{
+      width: 149px;
+      height: 67px;
+      margin-top: 63px;
+      @include flex-center;
+      gap: 15px;
+
+      .btnPaginBanner{
+        @include flex-center;
+        width: 67px;
+        height: 67px;
+        border-radius: 35px;
+        border: none;
+        background-color: #FFFFFF;
+        transition: all 100ms ease-in;
+
+        &:hover{
+          background-color: #F0F2F6;
+          cursor: pointer;
+        }
+      }
+    }
+  }
+}
+
+
+@mixin stepSett{
+  display: flex;
+  gap: 20px;
+  width: calc((100% - 58px) / 2);
+  align-items: center;
+  height: fit-content;
+
+  .number{
+    min-width: 77px;
+    height: 77px;
+    display: inline-flex;
+    border: 1px solid rgba(255, 255, 255, 0.46);
+    color: #FFFFFF;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50px;
+    font-family: 'rfDewiBold';
+    font-size: 24px;
+    line-height: 32px;
+  }
+  .descInstr{
+    font-family: 'rfDewiSemiBold';
+    display: inline-block;
+    color: #FFFFFF;
+    font-size: 16px;
+    line-height: 22px;
+    margin: 0;
+  }
+}
+
+
+@mixin secFooter{
+  @include flex-column;
+  gap: 9px;
+  width: fit-content;
+
+  .titleCatalogFt,
+  .secInfoFoot{
+    font-size: 15px;
+    line-height: 28px;
+  }
+
+  .titleCatalogFt{
+    font-family: 'rfDewiBlack';
+    color: #FFFFFF;
+    margin: 0;
+    text-transform: uppercase;
+  }
+
+  .secInfoFoot{
+    font-family: 'rfDewiRegular';
+    color: #DCDCE0;
+    text-decoration: none;
+    margin: 0;
+  }
+
+  .logoFooter{
+    margin-top: auto;
+  }
+
+  .secInfoFoot.linkEmFt{
+    text-decoration: underline;
+  }
+
+  .phoneNumbFt{
+    font-size: 16px;
+    line-height: 32px;
+    color: #FFFFFF;
+    font-family: 'rfDewiSemiBold';
+    text-decoration: none;
+  }
+  
+  .infoMesFt{
+    h6{
+      font-size: 12px;
+      line-height: 28px;
+      font-family: 'rfDewiUltraBold';
+      color: #FFFFFF;
+      margin: 0;
+      text-transform: uppercase;
+    }
+
+    .imgMesFt{
+      margin-top: 3px;
+      display: flex;
+      gap: 9px;
+    }
+  }
+
+  .contForInpEmFt{
+    @include flex-column;
+
+    form{
+      margin-bottom: 15px;
+      position: relative;
+
+      input{
+        width: 100%;
+        font-size: 13px;
+        line-height: 28px;
+        color: #DCDCE0;
+        background: none;
+        border: none;
+        border-bottom: 1px solid rgb(255, 255, 255, 0.4);
+        outline: none;
+      }
+
+      .addEmailUsFt{
+        position: absolute;
+        cursor: pointer;
+        right: 1px;
+        bottom: 7px;
+      }
+    }
+
+    .warnEmFt{
+      font-family: 'rfDewiRegular';
+      font-size: 12px;
+      line-height: 18px;
+      color: #707076;
+    }
+  }
+
+  .linkPolFt{
+    height: stretch;
+    @include flex-column;
+    justify-content: end;
+
+    .linksInExFt{
+      text-decoration: underline;
+      color: #707076;
+      font-size: 11px;
+      line-height: 18px;
+      font-family: 'rfDewiSemiBold';
+    }
+  }
+}

@@ -1,0 +1,13 @@
+@use '../../styles/mixins.scss' as mainStyle;
+
+section{
+  .banner1{
+    @include mainStyle.banners;
+    background-image: url(../../img/main/banner/banner1.png);
+  }
+
+  .banner2{
+    @include mainStyle.banners;
+    background-image: url(../../img/main/banner/banner2.png);
+  }
+}
