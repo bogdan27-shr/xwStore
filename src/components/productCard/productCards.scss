@@ -1,6 +1,6 @@
 @use '../../styles/mixins.scss' as mainStyle;
 
-.contForCard{
+.contForCards{
   @include mainStyle.flex-center;
   gap: 30px;
   padding-top: 38px;

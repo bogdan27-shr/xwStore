@@ -1,3 +1,5 @@
+@use '../../../styles/mixins.scss' as mainStyle;
+
 .oneCard{
   width: calc((100% - 90px) / 4);
 
@@ -23,6 +25,8 @@
   }
 
   .cardInfo{
+    @include mainStyle.flex-column;
+    
     .titleCard{
       font-family: 'rfDewiBold';
       margin: 0;

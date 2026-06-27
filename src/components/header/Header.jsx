@@ -25,25 +25,98 @@ export function Header (){
 
             <div className="someCriterias">
               <nav>
-                <ul>
-                  <li>
-                    {en.menu.header.clothing}
+                <ul className='navHeaderDesctop'>
+                  <li className='navItem'>
+                    {en.menu.header.clothing.title}
+                    <img src={arrowIcon} alt="Arrow"/>
+                    <ul className='dropMenuHdr'>
+                      {
+                        en.menu.header.clothing.categories.map((category) => {
+                          return (
+                            <li key={category.link}>
+                              <Link
+                                to={category.link}
+                                className='linksNvMnHd'
+                              >
+                                {category.title}
+                              </Link>
+                            </li>
+                          );
+                        })
+                      }
+                    </ul>
+                  </li>
+                  <li className='navItem'>
+                    {en.menu.header.shoes.title}
+                    <img src={arrowIcon} alt="Arrow"/>
+                    <ul className='dropMenuHdr'>
+                      {
+                        en.menu.header.shoes.categories.map((category) => {
+                          return (
+                            <li key={category.link}>
+                              <Link
+                                to={category.link}
+                                className='linksNvMnHd'
+                              >
+                                {category.title}
+                              </Link>
+                            </li>
+                          );
+                        })
+                      }
+                    </ul>
+                  </li>
+                  <li className='navItem'>
+                    {en.menu.header.brands.title}
                     <img src={arrowIcon} alt="Arrow"/>
                   </li>
-                  <li>
-                    {en.menu.header.shoes}
+                  <li className='navItem'>
+                    {en.menu.header.accessories.title}
                     <img src={arrowIcon} alt="Arrow"/>
+                    <ul className='dropMenuHdr'>
+                      {
+                        en.menu.header.accessories.categories.map((category) => {
+                          return (
+                            <li key={category.link}>
+                              <Link
+                                to={category.link}
+                                className='linksNvMnHd'
+                              >
+                                {category.title}
+                              </Link>
+                            </li>
+                          );
+                        })
+                      }
+                    </ul>
                   </li>
                   <li>
-                    {en.menu.header.brands}
-                    <img src={arrowIcon} alt="Arrow"/>
+                    <Link
+                      to={en.menu.header.cost_calculation.link}
+                      className='costCalcDsHd'
+                    >
+                      {en.menu.header.cost_calculation.title}
+                    </Link>
                   </li>
-                  <li>
-                    {en.menu.header.cost_calculation}
-                  </li>
-                  <li>
-                    {en.menu.header.information}
+                  <li className='navItem'>
+                    {en.menu.header.information.title}
                     <img src={arrowIcon} alt="Arrow"/>
+                    <ul className='dropMenuHdr'>
+                      {
+                        en.menu.header.information.categories.map((category) => {
+                          return (
+                            <li key={category.link}>
+                              <Link
+                                to={category.link}
+                                className='linksNvMnHd'
+                              >
+                                {category.title}
+                              </Link>
+                            </li>
+                          );
+                        })
+                      }
+                    </ul>
                   </li>
                 </ul>
               </nav>

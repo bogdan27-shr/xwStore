@@ -1,17 +1,31 @@
 import './oneCard.scss';
-
 import favoritesIcon from '../../../img/main/some/favorites.svg';
 
-export function OneCard () {
+import {Link} from 'react-router-dom';
+
+export function OneCard ({
+  id,
+  title,
+  price,
+  img
+}){
   return(
     <section className="oneCard">
       <div className="imgInCard">
-        <img src="https://cdn.dummyjson.com/product-images/beauty/essence-mascara-lash-princess/1.webp" alt=""/>
-        <img src={favoritesIcon} className='favoritesIconInCard' alt="" />
+        <Link
+          to={`/product/${id}`}
+        >
+          <img src={img[1]} alt={title}/>
+          <img src={favoritesIcon} className='favoritesIconInCard' alt="" />
+        </Link>
       </div>
       <div className="cardInfo">
-        <h4 className='titleCard'>Essence Mascara Lash Princess</h4>
-        <span className='priceinCard'>3242sd</span>
+        <Link
+          to={`/product/${id}`}
+        >
+          <h4 className='titleCard'>{title}</h4>
+        </Link>
+        <span className='priceinCard'>{price}</span>
       </div>
     </section>
   );

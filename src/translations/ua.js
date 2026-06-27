@@ -1,12 +1,42 @@
 export const ua = {
   menu : {
     header : {
-      clothing : `Одяг`,
-      shoes : `Взуття`,
-      brands : `Бренди`,
-      kitchen_accessories : 'Кухонні аксесуари',
+      clothing : {
+        title : `Одяг`,
+        categories : {
+          mens_shirts: `Чоловічі сорочки`,
+          womens_tops: `Жіночі топи`,
+          womens_dresses: `Жіночі сукні`
+        }
+      },
+      shoes : {
+        title : `Взуття`,
+        categories : {
+          mens_shoes: `Чоловіче взуття`,
+          womens_shoes: `Жіноче взуття`
+        }
+      },
+      brands : {
+        title : `Бренди`,
+        categories : {}
+      },
+      accessories : {
+        title : 'Аксесуари',
+        categories : {
+          bags : 'Сумки',
+          jewellery: 'Ювелірні вироби',
+          watches: 'Годинники',
+          sunglasses: 'Сонячні окуляри'
+        }
+      },
       cost_calculation : `Розрахунок вартосi`,
-      information : `Iнформацiя`,
+      information : {
+        title : `Iнформацiя`,
+        categories: {
+          about: "Зв'язатися з нами",
+          faq: "FAQ"
+        }
+      },
       cart : `Кошик`,
       search : `Пошук...`
     }

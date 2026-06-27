@@ -1,12 +1,78 @@
 export const en = {
   menu : {
     header : {
-      clothing : `Clothing`,
-      shoes : `Shoes`,
-      brands : `Brands`,
-      kitchen_accessories : 'Kitchen-accessories',
-      cost_calculation : `Cost calculation`,
-      information : `Information`,
+      clothing : {
+        title : `Clothing`,
+        categories : [
+          {
+            title : `Men's shirts`,
+            link : '/category/mens-shirts'
+          },
+          {
+            title : `Women's tops`,
+            link : '/category/womens-tops'
+          },
+          {
+            title : `Women's dresses`,
+            link : '/xwStore/category/womens-dresses'
+          }
+        ]
+      },
+      shoes : {
+        title : `Shoes`,
+        categories : [
+          {
+            title : `Men's shoes`,
+            link : '/xwStore/category/mens-shoes'
+          },
+          {
+            title : `Women's shoes`,
+            link : '/xwStore/category/womens-shoes'
+          }
+        ]
+      },
+      brands : {
+        title : `Brands`,
+        categories : []
+      },
+      accessories : {
+        title : 'Accessories',
+        categories : [
+          {
+            title : `Bags`,
+            link : '/xwStore/category/bags'
+          },
+          {
+            title : `Jewellery`,
+            link : '/xwStore/category/jewellery'
+          },
+          {
+            title : `Watches`,
+            link : '/xwStore/category/watches'
+          },
+          {
+            title : `Sunglasses`,
+            link : '/xwStore/category/sunglasses'
+          }
+        ]
+      },
+      cost_calculation : {
+        title : `Cost calculation`,
+        link : '/costcost-calculation'
+      },
+      information : {
+        title : `Information`,
+        categories: [
+          {
+            title : 'Contact us',
+            link : '/xwStore/information/contacts'
+          },
+          {
+            title : 'FAQ',
+            link : '/xwStore/information/faq'
+          }
+        ]
+      },
       cart : `Cart`,
       search : `Search...`
     }

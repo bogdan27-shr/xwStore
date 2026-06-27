@@ -4,14 +4,32 @@ import arrowNextIcon from '../../img/main/banner/arrowNext.svg'
 import {en} from '../../translations/en.js';
 
 import {Banner} from '../../components/banner/Banner.jsx';
-import {ProductCard} from '../../components/productCard/ProductCard.jsx';
+import {ProductCards} from '../../components/productCard/ProductCards.jsx';
 import {AboutStore} from '../../components/aboutStore/AboutStore.jsx';
 import {Link} from 'react-router-dom';
 
 export function Home ({
   products
 }){
-  console.log(products);
+  const categoriesAll = {};
+  products.forEach((el) => {
+    const cat = el.category;
+    if(!categoriesAll[cat]){
+      categoriesAll[cat] = [];
+    }
+    categoriesAll[cat].push(el);
+  });
+
+  const allWatches = products.filter((el) => {
+    return (
+      el.category === `mens-watches` ||
+      el.category === `womens-watches`
+    );
+  });
+
+  //console.log(categoriesAll);
+  //console.log(allWatches);
+
   return(
     <main>
       <div className="contForAll">
@@ -22,9 +40,9 @@ export function Home ({
 
         <div className="contCategory">
           <div className="categoryHead">
-            <h4>{en.menu.header.clothing}</h4>
+            <h4>{en.menu.header.clothing.categories[0].title}</h4>
             <Link
-              to='/'
+              to={en.menu.header.clothing.categories[0].link}
               className='showMoreHome'
             >
               {en.main.categories.more_products}
@@ -32,16 +50,18 @@ export function Home ({
             </Link>
           </div>
           <div className="presentCard">
-            <ProductCard/>
+            <ProductCards
+              category={categoriesAll['mens-shirts']}
+            />
           </div>
           <div className="btmPagin"></div>
         </div>
 
         <div className="contCategory">
           <div className="categoryHead">
-            <h4>{en.menu.header.shoes}</h4>
+            <h4>{en.menu.header.shoes.categories[0].title}</h4>
             <Link
-              to='/'
+              to={en.menu.header.shoes.categories[0].link}
               className='showMoreHome'
             >
               {en.main.categories.more_products}
@@ -49,16 +69,18 @@ export function Home ({
             </Link>
           </div>
           <div className="presentCard">
-            <ProductCard/>
+            <ProductCards
+              category={categoriesAll['mens-shoes']}
+            />
           </div>
           <div className="btmPagin"></div>
         </div>
 
         <div className="contCategory">
           <div className="categoryHead">
-            <h4>{en.menu.header.kitchen_accessories}</h4>
+            <h4>{en.menu.header.accessories.categories[2].title}</h4>
             <Link
-              to='/'
+              to={en.menu.header.accessories.categories[2].link}
               className='showMoreHome'
             >
               {en.main.categories.more_products}
@@ -66,7 +88,9 @@ export function Home ({
             </Link>
           </div>
           <div className="presentCard">
-            <ProductCard/>
+            <ProductCards
+             category={allWatches}
+            />
           </div>
           <div className="btmPagin"></div>
         </div>
