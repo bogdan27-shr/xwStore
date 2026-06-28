@@ -12,6 +12,7 @@ export function ProductCards ({
           category.slice(0,4).map((el) => {
             return(
               <OneCard
+                key={el.id}
                 id={el.id}
                 title={el.title}
                 price={el.price}

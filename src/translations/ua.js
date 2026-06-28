@@ -18,7 +18,7 @@ export const ua = {
       },
       brands : {
         title : `Бренди`,
-        categories : {}
+        categories : []
       },
       accessories : {
         title : 'Аксесуари',

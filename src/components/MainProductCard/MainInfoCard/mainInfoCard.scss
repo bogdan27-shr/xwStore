@@ -1,0 +1,122 @@
+@use '../../../styles/mixins.scss' as mainStyle;
+
+.mainInfoCard{
+  @include mainStyle.flex-column;
+  gap: 29px;
+
+  .nameProd{
+    font-size: 31px;
+    line-height: 42px;
+    font-family: 'rfDewiBlack';
+    color: #000000;
+    margin: 0;
+  }
+
+  .ratingProd p,
+  .descriptionInfoProduct p,
+  .brandProd p,
+  .inStock p,
+  .statusInStock p,
+  .warrantyInfo p,
+  .returnPol p{
+    @include mainStyle.textOnProdPage;
+
+    span{
+      font-family: 'rfDewiBold';
+      color: #626262;
+    }
+  }
+
+  .ratingProd{
+    p{
+      @include mainStyle.flex-center;
+      justify-content: start;
+      gap: 10px;
+
+      .ratingImg{
+        margin-top: 6px;
+
+        img{
+          max-width: 27px;
+        }
+      }
+      
+      span{
+        display: inline-flex;
+        color: #000000;
+      }
+    }
+  }
+
+  .brandProd{
+    p{
+      .linkToBrandInPr{
+        text-decoration: none;
+        color: #626262;
+        font-family: 'rfDewiBold';
+      }
+    }
+  }
+
+  .inStock{
+    .statusInStock{
+      p{
+        span{
+          display: inline-block;
+          width: 17px;
+          height: 17px;
+          border-radius: 20px;
+        }
+        span.yes{
+          background-color: rgb(47, 255, 54);
+        }
+        span.little{
+          background-color: rgb(231, 211, 1);
+        }
+        span.no{
+          background-color: rgb(231, 1, 1);
+        }
+      }
+    }
+  }
+
+  .contAddToCart{
+    display: flex;
+    gap: 34px;
+
+    .btnAddToCart{
+      font-family: 'rfDewiUltraBold';
+      font-size: 22px;
+      line-height: 20px;
+      color: #FFFFFF;
+      background-color: var(--black);
+      padding: 18px 23px;
+      @include mainStyle.flex-center;
+      justify-content: space-between;
+      gap: 23px;
+      border-radius: 5px;
+      cursor: pointer;
+
+      img{
+        margin-top: 3px;
+      }
+    }
+
+    .priceInCard{
+      color: #626262;
+      font-size: 20px;
+      line-height: 24px;
+      font-family: 'rfDewiRegular';
+      @include mainStyle.flex-center;
+    }
+  }
+
+  .descriptionInfoProduct{
+    width: 100%;
+    background-color: rgba(190, 190, 190, 0.3);
+    border-radius: 8px;
+    padding: 12px 8px;
+    margin-top: 15px;
+    margin-top: 10px;
+  }
+}

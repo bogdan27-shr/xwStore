@@ -113,6 +113,16 @@
 }
 
 
+@mixin textOnProdPage{
+  display: inline-block;
+  font-size: 22px;
+  line-height: 32px;
+  color: var(--black);
+  font-family: 'rfDewiSemiBold';
+  margin: 0;
+}
+
+
 @mixin secFooter{
   @include flex-column;
   gap: 9px;

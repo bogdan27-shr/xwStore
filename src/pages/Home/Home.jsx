@@ -3,9 +3,9 @@ import arrowNextIcon from '../../img/main/banner/arrowNext.svg'
 
 import {en} from '../../translations/en.js';
 
-import {Banner} from '../../components/banner/Banner.jsx';
+import {Banner} from '../../components/Banner/Banner.jsx';
 import {ProductCards} from '../../components/productCard/ProductCards.jsx';
-import {AboutStore} from '../../components/aboutStore/AboutStore.jsx';
+import {AboutStore} from '../../components/AboutStore/AboutStore.jsx';
 import {Link} from 'react-router-dom';
 
 export function Home ({
@@ -31,7 +31,7 @@ export function Home ({
   //console.log(allWatches);
 
   return(
-    <main>
+    <main className='homePage'>
       <div className="contForAll">
         
         <div className="contBan">

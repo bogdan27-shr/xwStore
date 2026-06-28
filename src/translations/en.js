@@ -14,7 +14,7 @@ export const en = {
           },
           {
             title : `Women's dresses`,
-            link : '/xwStore/category/womens-dresses'
+            link : '/category/womens-dresses'
           }
         ]
       },
@@ -23,11 +23,11 @@ export const en = {
         categories : [
           {
             title : `Men's shoes`,
-            link : '/xwStore/category/mens-shoes'
+            link : '/category/mens-shoes'
           },
           {
             title : `Women's shoes`,
-            link : '/xwStore/category/womens-shoes'
+            link : '/category/womens-shoes'
           }
         ]
       },
@@ -40,19 +40,19 @@ export const en = {
         categories : [
           {
             title : `Bags`,
-            link : '/xwStore/category/bags'
+            link : '/category/bags'
           },
           {
             title : `Jewellery`,
-            link : '/xwStore/category/jewellery'
+            link : '/category/jewellery'
           },
           {
             title : `Watches`,
-            link : '/xwStore/category/watches'
+            link : '/category/watches'
           },
           {
             title : `Sunglasses`,
-            link : '/xwStore/category/sunglasses'
+            link : '/category/sunglasses'
           }
         ]
       },
@@ -65,11 +65,11 @@ export const en = {
         categories: [
           {
             title : 'Contact us',
-            link : '/xwStore/information/contacts'
+            link : '/information/contacts'
           },
           {
             title : 'FAQ',
-            link : '/xwStore/information/faq'
+            link : '/information/faq'
           }
         ]
       },
@@ -116,6 +116,36 @@ export const en = {
     },
     categories : {
       more_products : 'More products'
+    }
+  },
+  one_product_page : {
+    navigation : {
+      home : {
+        title : 'Home page',
+        link : '/'
+      },
+      catalog : {
+        title : 'Catalog',
+        link : '/catalog'
+      }
+    },
+    some_info : {
+      rating : 'Rating',
+      brand : {
+        title : 'Brand',
+        link : ''
+      },
+      stock : {
+        title : 'Stock',
+        yes : 'In Stock',
+        little : 'Low Stock',
+        no : 'Out of Stock'
+      },
+      guarantee : 'Guarantee',
+      return_policy : 'Return policy'
+    },
+    btn : {
+      title : 'Add to cart'
     }
   },
   footer : {
