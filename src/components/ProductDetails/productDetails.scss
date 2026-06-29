@@ -1,0 +1,36 @@
+.detailsProdInPrPg{
+  margin-top: 107px;
+  margin-bottom: 100px;
+
+  .navInDetails{
+    padding: 0 280px;
+    border-top: 1px solid #F4F5F9;
+    border-bottom: 1px solid #F4F5F9;
+
+    ul,li{
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    ul{
+      display: flex;
+      gap: 50px;
+      padding: 16px 0;
+    }
+    
+    .detailsSom{
+      font-family: 'rfDewiSemiBold';
+      font-size: 18px;
+      color: var(--dark_gray);
+      cursor: pointer;
+      opacity: 0.4;
+      text-decoration: none;
+    }
+
+    .detailsSom.active{
+      border-bottom: 1px solid var(--blue);
+      line-height: 29px;
+      opacity: 1;
+    }
+  }
+}

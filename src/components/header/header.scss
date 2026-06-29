@@ -1,184 +1,29 @@
 @use '../../styles/mixins.scss' as mainStyle;
 
-header{
+header.showHd {
+  transform: translateY(0);
+}
+
+header.hideHd {
+  transform: translateY(-100%);
+}
+
+header {
   box-sizing: border-box;
   height: 100px;
   background-color: #121214;
   padding: 32px 0;
 
-  .contForAll{
+  .contForAll {
     height: 100%;
 
-    .headerCont{
+    .headerCont {
       @include mainStyle.flex-center;
       justify-content: space-between;
       gap: 100px;
       width: 1547px;
       margin-left: auto;
       margin-right: auto;
-
-      .logoHead{
-        height: 35px;
-
-        &:hover{
-          cursor: pointer;
-        }
-      }
-
-      .someCriterias{
-        nav{
-          display: flex;
-
-          .navHeaderDesctop{
-            list-style: none;
-            margin: 0;
-            padding: 0;
-            display: flex;
-            gap: 48px;
-
-            .navItem{
-              position: relative;
-
-              &:hover .dropMenuHdr{
-                visibility: visible;
-                opacity: 1;
-                transform: translateY(0); 
-                pointer-events: auto;
-              }
-
-              .dropMenuHdr{
-                position: absolute;
-                top: 100%;
-                left: 0;
-                list-style: none;
-                margin: 0;
-                padding: 26px 16px 29px;
-                background-color: var(--black);
-                @include mainStyle.flex-column;
-                gap: 42px;
-                visibility: hidden;
-                opacity: 0;
-                pointer-events: none;
-                transform: translateY(-20px);
-                transition: all 430ms ease;
-
-                li, .linksNvMnHd{
-                  font-family: 'rfDewiSemiBold';
-                  color: #D4D4DD;
-                  font-size: 15px;
-                  display: inline-block;
-                  width: max-content;
-                  cursor: pointer;
-                  transition: all 130ms linear;
-                  text-decoration: none;
-
-                  &:hover{
-                    color: #FFFFFF;
-                  }
-                }
-              }
-            }
-
-            li, .navItem, li>.costCalcDsHd{
-              color: #FFFFFF;
-              font-size: 16px;
-              @include mainStyle.flex-center;
-              font-family: 'rfDewiSemibold';
-              cursor: default;
-              text-decoration: none;
-
-              img{
-                width: 15px;
-                margin-left: 11px;
-                margin-top: 5px;
-              }
-            }
-
-            li>.costCalcDsHd{
-              cursor: pointer;
-            }
-          }
-        }
-      }
-
-      .userSett{
-        @include mainStyle.flex-center;
-        gap: 32px;
-
-        .usLeft{
-          @include mainStyle.flex-center;
-          align-items: end;
-          gap: 32px;
-
-          & img:hover{
-            cursor: pointer;
-          }
-
-          #searchIcon{
-            width: 22px;
-          }
-          #favoritesIcon{
-            width: 25px;
-          }
-          #profileIcon{
-            width: 19px;
-          }
-        }
-
-        .usRight{
-          @include mainStyle.flex-center;
-          gap: 5px;
-
-          &:hover{
-            cursor: pointer;
-          }
-
-          img{
-            width: 22px;
-          }
-
-          span{
-            font-family: 'ceraProBold';
-            color: #8C8F96;
-            margin-left: 2px;
-            font-size: 17px;
-
-            span{
-              margin-left: 5px;
-              @include mainStyle.flex-center;
-              display: inline-flex;
-              width: 32px;
-              height: 32px;
-              border-radius: 25px;
-              background-color: #49D0FF;
-              color: #FFFFFF;
-            }
-          }
-        }
-
-        .translatePage{
-          @include mainStyle.flex-center;
-          cursor: pointer;
-
-          p{
-            font-family: 'rfDewiUltraBold';
-            font-size: 26px;
-            margin: 0;
-            color: #aaedff;
-          }
-
-          img{
-            width: 15px;
-            margin-top: 5px;
-            margin-left: 5px;
-          }
-        }
-      }
-    }
-
-
-    .headerMb{
-      display: none;
     }
   }
 }

@@ -2,36 +2,26 @@ import './home.scss';
 import arrowNextIcon from '../../img/main/banner/arrowNext.svg'
 
 import {en} from '../../translations/en.js';
+import {groupAllCategory} from '../../functions/groupProdByCategory/groupProdByCategory.js';
+import {groupAllWatches} from '../../functions/groupAllWatches/groupAllWatches.js';
 
+import {Link} from 'react-router-dom';
 import {Banner} from '../../components/Banner/Banner.jsx';
 import {ProductCards} from '../../components/productCard/ProductCards.jsx';
 import {AboutStore} from '../../components/AboutStore/AboutStore.jsx';
-import {Link} from 'react-router-dom';
 
 export function Home ({
-  products
+  products,
+  searchValue
 }){
-  const categoriesAll = {};
-  products.forEach((el) => {
-    const cat = el.category;
-    if(!categoriesAll[cat]){
-      categoriesAll[cat] = [];
-    }
-    categoriesAll[cat].push(el);
-  });
-
-  const allWatches = products.filter((el) => {
-    return (
-      el.category === `mens-watches` ||
-      el.category === `womens-watches`
-    );
-  });
+  const categoriesAll = groupAllCategory(products);
+  const allWatches = groupAllWatches(products)
 
   //console.log(categoriesAll);
   //console.log(allWatches);
 
   return(
-    <main className='homePage'>
+    <div className='homePage'>
       <div className="contForAll">
         
         <div className="contBan">
@@ -98,6 +88,6 @@ export function Home ({
         <AboutStore/>
         
       </div>
-    </main>
+    </div>
   );
 }

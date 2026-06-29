@@ -4,41 +4,32 @@ import {en} from "../../translations/en.js";
 import {categoryMap} from "../../translations/categotyMap/categoryMap.js";
 
 import {Link} from 'react-router-dom';
+import { Fragment } from 'react';
 
 export function TopNav ({
-  currentCategory,
-  title,
-  id
+  links
 }){
   return(
-    <nav className='navInOneProduct'>
-      <Link
-        to={en.one_product_page.navigation.home.link}
-        className='linksInProdC'
-      >
-        {en.one_product_page.navigation.home.title}
-      </Link>
-      <span> / </span>
-      <Link
-        to={en.one_product_page.navigation.catalog.link}
-        className='linksInProdC'
-      >
-        {en.one_product_page.navigation.catalog.title}
-      </Link>
-      <span> / </span>
-      <Link
-        to={currentCategory.link}
-        className='linksInProdC'
-      >
-        {currentCategory.title}
-      </Link>
-      <span> / </span>
-      <Link
-        to={`/product/${id}`}
-        className='linksInProdC currentP'
-      >
-        {title}
-      </Link>
+    <nav className="navInOneProduct">
+      {
+        links.map((el, i) => {
+          return(
+            <Fragment key={i}>
+              <Link
+                to={el.link}
+                className={`linksInProdC ${i === links.length - 1 ? 'currentP' : ''}`}
+              >
+                {el.title}
+              </Link>
+              {
+                i !== links.length - 1 && (
+                  <span> / </span>
+                )
+              }
+            </Fragment>
+          );
+        })
+      }
     </nav>
   );
 }

@@ -2,10 +2,11 @@
 
 .footerHome{
   background-color: var(--black);
-  padding: 45px 286px 51px 280px;
+  padding: 45px 0 51px 0;
 
   .infoFooter{
-    width: 100%;
+    width: fit-content;
+    margin: 0 auto;
     column-gap: 212px;
     height: 275px;
     display: grid;

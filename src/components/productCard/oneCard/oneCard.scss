@@ -1,5 +1,9 @@
 @use '../../../styles/mixins.scss' as mainStyle;
 
+.oneCard.inCatalog{
+  width: calc((100% - 90px) / 3);
+}
+
 .oneCard{
   width: calc((100% - 90px) / 4);
 

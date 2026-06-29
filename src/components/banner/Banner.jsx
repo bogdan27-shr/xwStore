@@ -8,43 +8,39 @@ import {Link} from 'react-router-dom';
 
 export function Banner (){
   return(
-    <>
-      <section>
-        <div className="banner1">
+      <section className='banner1'>
 
-          <div className="leftSecBan">
-            <h2>
-              {en.main.banner.banner1.title}
-            </h2>
-            <p>
-              {en.main.banner.banner1.description}
-            </p>
-
-            <nav>
-              <Link
-                to='/'
-                className='btnBanner'
+        <div className="leftSecBan">
+          <h2>
+            {en.main.banner.banner1.title}
+          </h2>
+          <p>
+            {en.main.banner.banner1.description}
+          </p>
+          
+          <nav>
+            <Link
+              to='/catalog'
+              className='btnBanner'
+            >
+              {en.main.banner.button}
+              <img src={btnArrowIcon} alt="Arrow"/>
+            </Link>
+            <div className="paginBan">
+              <button
+                className='btnPaginBanner'
               >
-                {en.main.banner.button}
-                <img src={btnArrowIcon} alt="Arrow"/>
-              </Link>
-              <div className="paginBan">
-                <button
-                  className='btnPaginBanner'
-                >
-                  <img src={btnBackIcon} alt="Go to back"/>
-                </button>
-                <button
-                  className='btnPaginBanner'
-                >
-                  <img src={btnNextIcon} alt="Go to next"/>
-                </button>
-              </div>
-            </nav>
-          </div>
-
+                <img src={btnBackIcon} alt="Go to back"/>
+              </button>
+              <button
+                className='btnPaginBanner'
+              >
+                <img src={btnNextIcon} alt="Go to next"/>
+              </button>
+            </div>
+          </nav>
         </div>
+
       </section>
-    </>
   );
 }

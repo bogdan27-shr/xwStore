@@ -1,0 +1,27 @@
+@use '../../../styles/mixins.scss' as mainStyle;
+
+.detailsAboutProdPg{
+  margin-top: 17px;
+  @include mainStyle.flex-column;
+  padding-left: 280px;
+  width: 625px;
+
+  .abitDetailsProdPg{
+    @include mainStyle.flex-center;
+    justify-content: space-between;
+    border-bottom: 1px solid #EFEFEF;
+
+    span,.linkInDetPrPg{
+      font-family: 'rfDewiSemiBold';
+      font-size: 14px;
+      line-height: 22px;
+      color: var(--dark_gray);
+      text-decoration: none;
+    }
+
+    .linkInDetPrPg{
+      @include mainStyle.flex-center;
+      gap: 10px;
+    }
+  }
+}

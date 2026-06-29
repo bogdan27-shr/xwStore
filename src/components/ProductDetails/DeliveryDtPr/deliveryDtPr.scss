@@ -1,0 +1,23 @@
+.deliveryInfoInPrCPg{
+  padding-left: 280px;
+  margin-top: 21px;
+  max-width: 1127px;
+  margin-bottom: 100px;
+
+  h4,p{
+    margin: 0;
+    font-family: 'rfDewiSemiBold';
+  }
+
+  h4{
+    font-size: 21px;
+    line-height: 31px;
+    color: #121214;
+  }
+
+  p{
+    font-size: 16px;
+    line-height: 27px;
+    color: var(--dark_gray);
+  }
+}

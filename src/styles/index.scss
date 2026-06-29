@@ -1,9 +1,11 @@
 @use './fonts.scss';
+@use './mixins.scss' as mainStyle;
 
 :root{
   --black : #121214;
   --light_gray : #8C8F96;
   --blue : #49D0FF;
+  --dark_gray : #303030;
 }
 
 body{
@@ -16,4 +18,20 @@ body{
 .contForAll{
   max-width: 1920px;
   margin: 0 auto;
+}
+#root{
+  min-height: 100vh;
+  @include mainStyle.flex-column;
+}
+
+header{
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 10;
+  transition: all 300ms ease;
+}
+main{
+  flex: 1;
+  margin-top: 110px;
 }

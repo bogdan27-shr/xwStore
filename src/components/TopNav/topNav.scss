@@ -4,6 +4,7 @@
   @include mainStyle.flex-center;
   gap: 15px;
   justify-content: start;
+  padding: 0 280px;
 
   .linksInProdC,span{
     color: var(--light_gray);

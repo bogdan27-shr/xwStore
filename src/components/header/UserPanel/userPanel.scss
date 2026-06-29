@@ -1,0 +1,77 @@
+@use '../../../styles/mixins.scss' as mainStyle;
+
+.userSett {
+  @include mainStyle.flex-center;
+  gap: 32px;
+
+  .usLeft {
+    @include mainStyle.flex-center;
+    align-items: end;
+    gap: 32px;
+
+    & img:hover {
+      cursor: pointer;
+    }
+
+    #searchIcon {
+      width: 22px;
+    }
+
+    #favoritesIcon {
+      width: 25px;
+    }
+
+    #profileIcon {
+      width: 19px;
+    }
+  }
+
+  .usRight {
+    @include mainStyle.flex-center;
+    gap: 5px;
+
+    &:hover {
+      cursor: pointer;
+    }
+
+    img {
+      width: 22px;
+    }
+
+    span {
+      font-family: 'ceraProBold';
+      color: #8C8F96;
+      margin-left: 2px;
+      font-size: 17px;
+
+      span {
+        margin-left: 5px;
+        @include mainStyle.flex-center;
+        display: inline-flex;
+        width: 32px;
+        height: 32px;
+        border-radius: 25px;
+        background-color: #49D0FF;
+        color: #FFFFFF;
+      }
+    }
+  }
+
+  .translatePage {
+    @include mainStyle.flex-center;
+    cursor: pointer;
+
+    p {
+      font-family: 'rfDewiUltraBold';
+      font-size: 26px;
+      margin: 0;
+      color: #aaedff;
+    }
+
+    img {
+      width: 15px;
+      margin-top: 5px;
+      margin-left: 5px;
+    }
+  }
+}

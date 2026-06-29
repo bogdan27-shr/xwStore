@@ -1,7 +1,7 @@
 import './oneCard.scss';
 import favoritesIcon from '../../../img/main/some/favorites.svg';
 
-import {Link} from 'react-router-dom';
+import {Link, useLocation} from 'react-router-dom';
 
 export function OneCard ({
   id,
@@ -9,8 +9,13 @@ export function OneCard ({
   price,
   img
 }){
+  const currentLink = useLocation();
+  const numberCards = currentLink.pathname === '/' ? 4 : 3;
+
   return(
-    <section className="oneCard">
+    <section 
+      className={`oneCard ${numberCards === 3 ? 'inCatalog' : ''}`}
+    >
       <div className="imgInCard">
         <Link
           to={`/product/${id}`}

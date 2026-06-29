@@ -1,4 +1,5 @@
 import './mainProductCard.scss';
+import favoritesIcon from '../../img/main/some/favorites.svg';
 
 import {useState} from 'react';
 import {MainInfoCard} from './MainInfoCard/MainInfoCard.jsx';
@@ -6,7 +7,7 @@ import {MainInfoCard} from './MainInfoCard/MainInfoCard.jsx';
 export function MainProductCard ({
   oneProduct
 }){
-  //console.log(oneProduct);
+  console.log(oneProduct);
 
   let [currentImg, setCurrentImg] = useState(0);
 
@@ -19,6 +20,11 @@ export function MainProductCard ({
           className="mainImg" 
           src={oneProduct.images[currentImg]} 
           alt={oneProduct.title}
+        />
+        <img
+          className='favIconStar'
+          src={favoritesIcon} 
+          alt="Star" 
         />
 
         <div className="paginImgs">
