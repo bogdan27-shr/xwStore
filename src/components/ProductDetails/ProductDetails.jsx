@@ -1,6 +1,6 @@
 import './productDetails.scss';
 
-import {en} from '../../translations/en.js';
+import {en} from '../../translations/indexEn.js';
 
 import {useState} from 'react';
 import {Link} from 'react-router-dom';
@@ -22,24 +22,24 @@ export function ProductDetails ({
             className={`detailsSom ${activeWin === 'details' ? 'active' : ''}`}
             onClick={() => setActiveWin('details')}
           >
-            {en.one_product_page.some_info.details.details.title}
+            {en.product.details.details.title}
           </li>
           <li 
             className={`detailsSom ${activeWin === 'delivery' ? 'active' : ''}`}
             onClick={() => setActiveWin('delivery')}
           >
-            {en.one_product_page.some_info.details.delivery.title}
+            {en.product.details.delivery.title}
           </li>
           <li 
             className={`detailsSom ${activeWin === 'faq' ? 'active' : ''}`}
             onClick={() => setActiveWin('faq')}
           >
             <Link
-              to={en.menu.header.information.categories[1].link}
+              to={en.header.information.categories[1].link}
               className='detailsSom'
               target='_blank'
             >
-              {en.menu.header.information.categories[1].title}
+              {en.header.information.categories[1].title}
             </Link>
           </li>
         </ul>

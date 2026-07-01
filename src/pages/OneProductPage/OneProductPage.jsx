@@ -1,6 +1,6 @@
 import './oneProductPage.scss';
 
-import {en} from '../../translations/en.js';
+import {en} from '../../translations/indexEn.js';
 import {categoryMap} from '../../translations/categotyMap/categoryMap.js';
 
 import {useParams} from 'react-router-dom';
@@ -30,12 +30,12 @@ export function OneProductPage ({
       <TopNav
         links={[
           {
-            title: en.one_product_page.navigation.home.title,
-            link: en.one_product_page.navigation.home.link,
+            title: en.common.navigation.home.title,
+            link: en.common.navigation.home.link,
           },
           {
-            title: en.one_product_page.navigation.catalog.title,
-            link: en.one_product_page.navigation.catalog.link,
+            title: en.common.navigation.catalog.title,
+            link: en.common.navigation.catalog.link,
           },
           {
             title: currentCategory.title,

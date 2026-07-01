@@ -1,7 +1,5 @@
 import './header.scss';
 
-import {en} from '../../translations/en.js';
-
 import {useLocation} from 'react-router-dom';
 import {useEffect, useState} from 'react';
 import {LogoHeader} from './LogoHeader/LogoHeader.jsx';

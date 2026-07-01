@@ -3,7 +3,7 @@ import arrowAddToCartIcon from '../../../img/main/oneProductCard/arrowAddToCart.
 import ratingStarIcon from '../../../img/main/oneProductCard/ratingStar.svg';
 import fillRatingStarIcon from '../../../img/main/oneProductCard/fillRatingStar.svg';
 
-import {en} from '../../../translations/en.js';
+import {en} from '../../../translations/indexEn.js';
 
 import {Link} from 'react-router-dom';
 
@@ -15,13 +15,13 @@ export function MainInfoCard({
   let stockText, cirSt;
 
   if(stock === `In Stock`){
-    stockText = en.one_product_page.some_info.stock.yes;
+    stockText = en.common.stock.yes;
     cirSt = 'yes';
   }else if(stock === `Low Stock`){
-    stockText = en.one_product_page.some_info.stock.little;
+    stockText = en.common.stock.little;
     cirSt = 'little';
   }else{
-    stockText = en.one_product_page.some_info.stock.no;
+    stockText = en.common.stock.no;
     cirSt = 'no';
   }
 
@@ -35,7 +35,7 @@ export function MainInfoCard({
 
       <div className="ratingProd">
         <p>
-          {en.one_product_page.some_info.rating}
+          {en.product.rating}
           :
           <span className="ratingImg">
             {
@@ -58,7 +58,7 @@ export function MainInfoCard({
 
       <div className="brandProd">
         <p>
-          {en.one_product_page.some_info.brand.title} : <Link
+          {en.common.labels.brand} : <Link
 
             to='/'
             className='linkToBrandInPr'
@@ -70,7 +70,7 @@ export function MainInfoCard({
 
       <div className="inStock">
         <p>
-          {en.one_product_page.some_info.stock.title} : <span>{oneProduct.stock}</span>
+          {en.common.labels.stock} : <span>{oneProduct.stock}</span>
         </p>
         <div className="statusInStock">
           <p>
@@ -81,7 +81,7 @@ export function MainInfoCard({
 
       <div className="warrantyInfo">
         <p>
-          {en.one_product_page.some_info.guarantee} : <span>{oneProduct.warrantyInformation}</span>
+          {en.product.guarantee} : <span>{oneProduct.warrantyInformation}</span>
         </p>
       </div>
 
@@ -92,7 +92,7 @@ export function MainInfoCard({
         <button
           className='btnAddToCart'
         >
-          {en.one_product_page.btn.title}
+          {en.common.buttons.add_to_cart}
           <img src={arrowAddToCartIcon} alt="Add to cart" />
         </button>
       </div>
@@ -105,7 +105,7 @@ export function MainInfoCard({
 
       <div className="returnPol">
         <p>
-          {en.one_product_page.some_info.return_policy} : <span>{oneProduct.returnPolicy}</span>
+          {en.product.return_policy} : <span>{oneProduct.returnPolicy}</span>
         </p>
       </div>
     </div>

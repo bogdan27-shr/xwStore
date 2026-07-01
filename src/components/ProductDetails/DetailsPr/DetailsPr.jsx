@@ -1,7 +1,7 @@
 import './detailsPr.scss';
 import arrowInDetailsIcon from '../../../img/main/oneProductCard/arrowInDetails.svg';
 
-import {en} from '../../../translations/en.js';
+import {en} from '../../../translations/indexEn.js';
 
 import {Link} from 'react-router-dom';
 
@@ -13,21 +13,21 @@ export function DetailsPr ({
 }){
   const details = [
     {
-      title: en.one_product_page.some_info.details.details.info[0],
+      title: en.product.details.details.info[0],
       value: id,
     },
     {
-      title: en.one_product_page.some_info.details.details.info[1],
+      title: en.product.details.details.info[1],
       value: currentCategory.title,
       link: currentCategory.link,
     },
     {
-      title: en.one_product_page.some_info.details.details.info[2],
+      title: en.product.details.details.info[2],
       value: brand,
-      link: `/brand/${brand}`,
+      link: `/catalog?brand=${encodeURIComponent(brand)}`,
     },
     {
-      title: en.one_product_page.some_info.details.details.info[3],
+      title: en.product.details.details.info[3],
       value: model,
     },
   ];

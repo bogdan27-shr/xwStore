@@ -1,54 +1,52 @@
-import {en} from '../en.js';
-
 export const categoryMap = {
   'mens-shirts': {
-    title: en.menu.header.clothing.categories[0].title,
-    link: en.menu.header.clothing.categories[0].link,
-    section: en.menu.header.clothing.title,
+    title: "Men's shirts",
+    link: '/category/mens-shirts',
+    section: 'Clothing'
   },
   'womens-tops': {
-    title: en.menu.header.clothing.categories[1].title,
-    link: en.menu.header.clothing.categories[1].link,
-    section: en.menu.header.clothing.title,
+    title: "Women's tops",
+    link: '/category/tops',
+    section: 'Clothing'
   },
   'womens-dresses': {
-    title: en.menu.header.clothing.categories[2].title,
-    link: en.menu.header.clothing.categories[2].link,
-    section: en.menu.header.clothing.title,
+    title: "Women's dresses",
+    link: '/category/womens-dresses',
+    section: 'Clothing'
   },
   'mens-shoes': {
-    title: en.menu.header.shoes.categories[0].title,
-    link: en.menu.header.shoes.categories[0].link,
-    section: en.menu.header.shoes.title,
+    title: "Men's shoes",
+    link: '/category/mens-shoes',
+    section: 'Shoes'
   },
   'womens-shoes': {
-    title: en.menu.header.shoes.categories[1].title,
-    link: en.menu.header.shoes.categories[1].link,
-    section: en.menu.header.shoes.title,
+    title: "Women's shoes",
+    link: '/category/womens-shoes',
+    section: 'Shoes'
   },
   'mens-watches': {
-    title: en.menu.header.accessories.categories[2].title,
-    link: en.menu.header.accessories.categories[2].link,
-    section: en.menu.header.accessories.title,
+    title: 'Watches',
+    link: '/category/watches',
+    section: 'Accessories'
   },
   'womens-watches': {
-    title: en.menu.header.accessories.categories[2].title,
-    link: en.menu.header.accessories.categories[2].link,
-    section: en.menu.header.accessories.title,
+    title: 'Watches',
+    link: '/category/watches',
+    section: 'Accessories'
   },
   'womens-bags': {
-    title: en.menu.header.accessories.categories[0].title,
-    link: en.menu.header.accessories.categories[0].link,
-    section: en.menu.header.accessories.title,
+    title: 'Bags',
+    link: '/category/bags',
+    section: 'Accessories'
   },
   'womens-jewellery': {
-    title: en.menu.header.accessories.categories[1].title,
-    link: en.menu.header.accessories.categories[1].link,
-    section: en.menu.header.accessories.title,
+    title: 'Jewellery',
+    link: '/category/jewellery',
+    section: 'Accessories'
   },
   'sunglasses': {
-    title: en.menu.header.accessories.categories[3].title,
-    link: en.menu.header.accessories.categories[3].link,
-    section: en.menu.header.accessories.title,
-  },
+    title: 'Sunglasses',
+    link: '/category/sunglasses',
+    section: 'Accessories'
+  }
 };

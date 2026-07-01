@@ -5,7 +5,7 @@ import shippingIcon from '../../img/main/aboutStore/shipping.svg';
 import humansIcon from '../../img/main/aboutStore/humans.svg';
 import easeWindowIcon from '../../img/main/aboutStore/easeWindow.svg';
 
-import {en} from '../../translations/en.js';
+import {en} from '../../translations/indexEn.js';
 
 import {Link} from 'react-router-dom';
 
@@ -16,10 +16,10 @@ export function AboutStore (){
         <div className="aboutCostDisc">
           <div className="titleDisc">
             <h4>
-              {en.main.banner.aboutStore.title}
+              {en.home.banner.aboutStore.title}
             </h4>
             <p>
-              {en.main.banner.aboutStore.description}
+              {en.home.banner.aboutStore.description}
             </p>
           </div>
         </div>
@@ -28,20 +28,20 @@ export function AboutStore (){
           <div className="varOneInstr">
             <span className="number">1</span>
             <p className="descInstr">
-              {en.main.banner.aboutStore.step_one}
+              {en.home.banner.aboutStore.step_one}
             </p>
           </div>
           <div className="varTwoInstr">
             <span className="number">2</span>
             <p className="descInstr">
-              {en.main.banner.aboutStore.step_two}
+              {en.home.banner.aboutStore.step_two}
             </p>
           </div>
           <Link
             to='/'
             className='btnToCalcCost'
           >
-            {en.main.banner.aboutStore.btn_text}
+            {en.home.banner.aboutStore.btn_text}
             <img src={arrowRightIcon} alt="Arrow"/>
           </Link>
         </div>
@@ -57,18 +57,18 @@ export function AboutStore (){
         <div className="mainTextAbout">
           <div className="headerTextAb">
             <h4>
-              {en.main.banner.aboutStore.about_banner.title}
+              {en.home.banner.aboutStore.about_banner.title}
             </h4>
           </div>
           <div className="descMainText">
             <p>
-              {en.main.banner.aboutStore.about_banner.description.paragraph_one}
+              {en.home.banner.aboutStore.about_banner.description.paragraph_one}
             </p>
             <p>
-              {en.main.banner.aboutStore.about_banner.description.paragraph_two}
+              {en.home.banner.aboutStore.about_banner.description.paragraph_two}
             </p>
             <p>
-              {en.main.banner.aboutStore.about_banner.description.paragraph_three}
+              {en.home.banner.aboutStore.about_banner.description.paragraph_three}
             </p>
           </div>
         </div>
@@ -78,10 +78,10 @@ export function AboutStore (){
             <img src={shippingIcon} alt="Shipping"/>
             <div className="serviceDisc">
               <p className="titleServ">
-                {en.main.banner.aboutStore.about_banner.services.service_one.title}
+                {en.home.banner.aboutStore.about_banner.services.service_one.title}
               </p>
               <p className="discServ">
-                {en.main.banner.aboutStore.about_banner.services.service_one.description}
+                {en.home.banner.aboutStore.about_banner.services.service_one.description}
               </p>
             </div>
           </div>
@@ -90,10 +90,10 @@ export function AboutStore (){
             <img src={humansIcon} alt="Shipping"/>
             <div className="serviceDisc">
               <p className="titleServ">
-                {en.main.banner.aboutStore.about_banner.services.service_two.title}
+                {en.home.banner.aboutStore.about_banner.services.service_two.title}
               </p>
               <p className="discServ">
-                {en.main.banner.aboutStore.about_banner.services.service_two.description}
+                {en.home.banner.aboutStore.about_banner.services.service_two.description}
               </p>
             </div>
           </div>
@@ -102,10 +102,10 @@ export function AboutStore (){
             <img src={easeWindowIcon} alt="Window"/>
             <div className="serviceDisc">
               <p className="titleServ">
-                {en.main.banner.aboutStore.about_banner.services.service_three.title}
+                {en.home.banner.aboutStore.about_banner.services.service_three.title}
               </p>
               <p className="discServ">
-                {en.main.banner.aboutStore.about_banner.services.service_three.description}
+                {en.home.banner.aboutStore.about_banner.services.service_three.description}
               </p>
             </div>
           </div>

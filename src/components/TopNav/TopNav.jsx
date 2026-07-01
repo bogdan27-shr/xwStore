@@ -1,10 +1,7 @@
 import './topNav.scss';
 
-import {en} from "../../translations/en.js";
-import {categoryMap} from "../../translations/categotyMap/categoryMap.js";
-
 import {Link} from 'react-router-dom';
-import { Fragment } from 'react';
+import {Fragment} from 'react';
 
 export function TopNav ({
   links

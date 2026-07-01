@@ -1,7 +1,7 @@
 import './headerNav.scss';
 import arrowIcon from '../../../../img/header/icons/arrow.svg';
 
-import {en} from '../../../../translations/en';
+import {en} from '../../../../translations/indexEn.js';
 
 import {Link} from 'react-router-dom';
 
@@ -15,18 +15,18 @@ export function HeaderNav({
         <ul className='navHeaderDesctop'>
           <li className='navItem'>
             <Link
-              to={en.menu.header.catalog.link}
+              to={en.header.catalog.link}
               className='openCatalog'
             >
-              {en.menu.header.catalog.title}
+              {en.header.catalog.title}
             </Link>
           </li>
           <li className='navItem'>
-            {en.menu.header.clothing.title}
+            {en.header.clothing.title}
             <img src={arrowIcon} alt="Arrow" />
             <ul className='dropMenuHdr'>
               {
-                en.menu.header.clothing.categories.map((category) => {
+                en.header.clothing.categories.map((category) => {
                   return (
                     <li key={category.link}>
                       <Link
@@ -42,11 +42,11 @@ export function HeaderNav({
             </ul>
           </li>
           <li className='navItem'>
-            {en.menu.header.shoes.title}
+            {en.header.shoes.title}
             <img src={arrowIcon} alt="Arrow" />
             <ul className='dropMenuHdr'>
               {
-                en.menu.header.shoes.categories.map((category) => {
+                en.header.shoes.categories.map((category) => {
                   return (
                     <li key={category.link}>
                       <Link
@@ -62,11 +62,11 @@ export function HeaderNav({
             </ul>
           </li>
           <li className='navItem'>
-            {en.menu.header.accessories.title}
+            {en.header.accessories.title}
             <img src={arrowIcon} alt="Arrow" />
             <ul className='dropMenuHdr'>
               {
-                en.menu.header.accessories.categories.map((category) => {
+                en.header.accessories.categories.map((category) => {
                   return (
                     <li key={category.link}>
                       <Link
@@ -82,11 +82,11 @@ export function HeaderNav({
             </ul>
           </li>
           <li className='navItem'>
-            {en.menu.header.information.title}
+            {en.header.information.title}
             <img src={arrowIcon} alt="Arrow" />
             <ul className='dropMenuHdr'>
               {
-                en.menu.header.information.categories.map((category) => {
+                en.header.information.categories.map((category) => {
                   return (
                     <li key={category.link}>
                       <Link
@@ -103,10 +103,10 @@ export function HeaderNav({
           </li>
           <li>
             <Link
-              to={en.menu.header.cost_calculation.link}
+              to={en.header.cost_calculation.link}
               className='costCalcDsHd'
             >
-              {en.menu.header.cost_calculation.title}
+              {en.header.cost_calculation.title}
             </Link>
           </li>
         </ul>

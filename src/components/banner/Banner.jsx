@@ -3,19 +3,18 @@ import btnArrowIcon from '../../img/main/banner/btnArrow.svg';
 import btnBackIcon from '../../img/main/banner/arrowBack.svg';
 import btnNextIcon from '../../img/main/banner/arrowNext.svg';
 
-import {en} from '../../translations/en.js';
+import {en} from '../../translations/indexEn.js';
 import {Link} from 'react-router-dom';
 
 export function Banner (){
   return(
       <section className='banner1'>
-
         <div className="leftSecBan">
           <h2>
-            {en.main.banner.banner1.title}
+            {en.home.banner.banner1.title}
           </h2>
           <p>
-            {en.main.banner.banner1.description}
+            {en.home.banner.banner1.description}
           </p>
           
           <nav>
@@ -23,9 +22,10 @@ export function Banner (){
               to='/catalog'
               className='btnBanner'
             >
-              {en.main.banner.button}
+              {en.home.banner.button}
               <img src={btnArrowIcon} alt="Arrow"/>
             </Link>
+            
             <div className="paginBan">
               <button
                 className='btnPaginBanner'
@@ -40,7 +40,6 @@ export function Banner (){
             </div>
           </nav>
         </div>
-
       </section>
   );
 }

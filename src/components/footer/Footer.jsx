@@ -5,7 +5,7 @@ import telegramIcon from '../../img/footer/icons/iconTelegram.svg';
 import whatsAppIcon from '../../img/footer/icons/iconWhatsApp.svg';
 import addEmailIcon from '../../img/footer/icons/addEmail.svg';
 
-import {en} from '../../translations/en.js';
+import {en} from '../../translations/indexEn.js';
 
 import {Link} from 'react-router-dom';
 
@@ -31,12 +31,6 @@ export function Footer(){
                 className='secInfoFoot'
               >
                 {en.footer.catalog.shoes}
-              </Link>
-              <Link
-                to='/'
-                className='secInfoFoot'
-              >
-                {en.footer.catalog.brands}
               </Link>
               <Link
                 to='/'

@@ -1,7 +1,7 @@
 import './headerSearch.scss';
 import searchIcon from '../../../../img/header/icons/search.svg';
 
-import {en} from '../../../../translations/en.js';
+import {en} from '../../../../translations/indexEn.js';
 
 export function HeaderSearch ({
   searchValue,
@@ -12,7 +12,7 @@ export function HeaderSearch ({
       <input 
         type="text" 
         id="searchHeader"
-        placeholder={en.menu.header.search}
+        placeholder={en.header.search}
         value={searchValue}
         onChange={(e) => setSearchValue(e.target.value)}
       />

@@ -1,29 +1,24 @@
 import './mainCatalog.scss';
 
-import {en} from '../../translations/en.js';
+import {en} from '../../translations/indexEn.js';
 import {groupAllCategory} from '../../functions/groupProdByCategory/groupProdByCategory.js';
 import {groupAllWatches} from '../../functions/groupAllWatches/groupAllWatches.js';
 
+import {FilterInCatalogPage} from './FilterInCatalogPage/FilterInCatalogPage.jsx';
 import {ProductCards} from '../productCard/ProductCards.jsx';
 
 export function MainCatalog ({
   products
 }){
   const allCategory = groupAllCategory(products);
-  console.log(allCategory);
+  //console.log(allCategory);
 
   return(
     <div className="catalogAllCtPg">
 
-      <div className="filterIncatalog">
-        <nav className="selectCategoryInCt">
-          <h4
-            className='titleFilter'
-          >
-            kjn
-          </h4>
-        </nav>
-      </div>
+      <FilterInCatalogPage
+        allCategory={allCategory}
+      />
 
       <div className="showSomeProd">
         <ProductCards
