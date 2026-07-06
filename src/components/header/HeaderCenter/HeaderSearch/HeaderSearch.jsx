@@ -3,7 +3,7 @@ import searchIcon from '../../../../img/header/icons/search.svg';
 
 import {en} from '../../../../translations/indexEn.js';
 
-export function HeaderSearch ({
+export function HeaderSearch({
   searchValue,
   setSearchValue
 }){

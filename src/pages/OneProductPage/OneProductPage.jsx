@@ -22,8 +22,6 @@ export function OneProductPage ({
   }
 
   const currentCategory = categoryMap[oneProduct.category];
-  
-  //console.log(oneProduct);
 
   return(
     <div className="contForOneProduct">

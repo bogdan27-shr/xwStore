@@ -11,7 +11,7 @@ export function ProductDetails ({
   oneProduct,
   currentCategory
 }){
-  console.log(oneProduct);
+  //console.log(oneProduct);
   const [activeWin, setActiveWin] = useState('details');
 
   return(

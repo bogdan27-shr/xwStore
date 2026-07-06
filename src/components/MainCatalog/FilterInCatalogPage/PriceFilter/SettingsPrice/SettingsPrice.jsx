@@ -1,19 +1,20 @@
 import {en} from "../../../../../translations/indexEn.js";
-import {useState} from "react";
 
-export function SettingsPrice() {
+export function SettingsPrice({
+  filters,
+  setFilters
+}){
   const minPrice = 0, maxPrice = 10000, minGap = 5;
-  
-  const [priceFrom, setPriceFrom] = useState(minPrice);
-  const [priceTo, setPriceTo] = useState(maxPrice);
 
   const handleFromChange = (value) => {
     if (value === '') {
-      setPriceFrom('');
+      setFilters(prev => ({
+        ...prev, priceFrom : ''
+      }));
       return;
     }
-    const num = Number(value);
 
+    const num = Number(value);
     if (isNaN(num)){
       return;
     }
@@ -21,15 +22,20 @@ export function SettingsPrice() {
       Math.max(num, minPrice),
       maxPrice
     );
-    setPriceFrom(Math.min(clamped, priceTo - minGap));
+    setFilters(prev => ({
+      ...prev,
+      priceFrom : Math.min(clamped, prev.priceTo - minGap)
+    }));
   };
   const handleToChange = (value) => {
     if (value === '') {
-      setPriceTo('');
+      setFilters(prev => ({
+        ...prev, priceTo : ''
+      }));
       return;
     }
-    const num = Number(value);
 
+    const num = Number(value);
     if (isNaN(num)){
       return;
     }
@@ -37,7 +43,10 @@ export function SettingsPrice() {
       Math.max(num, minPrice),
       maxPrice
     );
-    setPriceTo(Math.max(clamped, priceFrom + minGap));
+    setFilters(prev => ({
+      ...prev,
+      priceTo : Math.max(clamped, prev.priceFrom + minGap)
+    }));
   };
 
   return (
@@ -48,7 +57,7 @@ export function SettingsPrice() {
 
         <input
           type="number"
-          value={priceFrom === '' ? '' : priceFrom}
+          value={filters.priceFrom === '' ? '' : filters.priceFrom}
           placeholder={en.catalog.navigation.price.from}
           onChange={(e) => handleFromChange(e.target.value)}
         />
@@ -61,12 +70,12 @@ export function SettingsPrice() {
 
         <input
           type="number"
-          value={priceTo === '' ? '' : priceTo}
+          value={filters.priceTo === '' ? '' : filters.priceTo}
           placeholder={en.catalog.navigation.price.to}
           onChange={(e) => handleToChange(e.target.value)}
         />
       </div>
-
+      
     </div>
   );
 }

@@ -2,7 +2,10 @@ import {en} from "../../../../translations/indexEn.js";
 
 import {SettingsPrice} from "./SettingsPrice/SettingsPrice.jsx";
 
-export function PriceFilter (){
+export function PriceFilter ({
+  filters,
+  setFilters
+}){
   return(
     <nav className="selectFilter">
       <h4
@@ -13,7 +16,10 @@ export function PriceFilter (){
 
       <div className="selectPrice">
 
-        <SettingsPrice/>
+        <SettingsPrice
+          filters={filters}
+          setFilters={setFilters}
+        />
 
       </div>
     </nav>

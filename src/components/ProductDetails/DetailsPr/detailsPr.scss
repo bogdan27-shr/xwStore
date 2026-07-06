@@ -1,15 +1,15 @@
 @use '../../../styles/mixins.scss' as mainStyle;
 
 .detailsAboutProdPg{
-  margin-top: 17px;
+  margin: 17px auto 0 auto;
   @include mainStyle.flex-column;
-  padding-left: 280px;
-  width: 625px;
+  width: 1360px;
 
   .abitDetailsProdPg{
     @include mainStyle.flex-center;
     justify-content: space-between;
     border-bottom: 1px solid #EFEFEF;
+    width: 333px;
 
     span,.linkInDetPrPg{
       font-family: 'rfDewiSemiBold';

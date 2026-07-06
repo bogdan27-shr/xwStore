@@ -5,15 +5,15 @@ export const headerTrEn = {
     categories : [
       { 
         title : "Men's shirts",
-        link : '/category/mens-shirts'
+        link : '/catalog/mens-shirts'
       },
       {
         title : "Women's tops",
-        link : '/category/tops'
+        link : '/catalog/tops'
       },
       {
         title : "Women's dresses",
-        link : '/category/womens-dresses'
+        link : '/catalog/womens-dresses'
       }
     ]
   },
@@ -23,11 +23,11 @@ export const headerTrEn = {
     categories : [
       {
         title : "Men's shoes",
-        link : '/category/mens-shoes'
+        link : '/catalog/mens-shoes'
       },
       {
         title : "Women's shoes",
-        link : '/category/womens-shoes'
+        link : '/catalog/womens-shoes'
       }
     ]
   },
@@ -41,19 +41,19 @@ export const headerTrEn = {
     categories : [
       {
         title : 'Bags',
-        link : '/category/bags'
+        link : '/catalog/bags'
       },
       {
         title : 'Jewellery',
-        link : '/category/jewellery'
+        link : '/catalog/jewellery'
       },
       {
         title : 'Watches',
-        link : '/category/watches'
+        link : '/catalog/watches'
       },
       {
         title : 'Sunglasses',
-        link : '/category/sunglasses'
+        link : '/catalog/sunglasses'
       }
     ]
   },

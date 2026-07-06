@@ -1,10 +1,12 @@
 @use '../../styles/mixins.scss' as mainStyle;
 
 .navInOneProduct{
+  width: 1360px;
   @include mainStyle.flex-center;
   gap: 15px;
   justify-content: start;
-  padding: 0 280px;
+  margin: 0 auto;
+  
 
   .linksInProdC,span{
     color: var(--light_gray);

@@ -1,11 +1,11 @@
 @use '../../styles/mixins.scss' as mainStyle;
 
 .mainTopCard{
-  width: 100%;
-  padding: 0 280px;
+  width: 1360px;
   display: flex;
   gap: 30px;
   margin-top: 37px;
+  margin: 37px auto 0 auto;
 
   .imgsCard,.mainInfoCard{
     width: calc((100% - 30px) / 2);

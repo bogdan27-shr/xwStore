@@ -4,27 +4,44 @@ import {en} from '../../translations/indexEn.js';
 import {groupAllCategory} from '../../functions/groupProdByCategory/groupProdByCategory.js';
 import {groupAllWatches} from '../../functions/groupAllWatches/groupAllWatches.js';
 
+import {useState} from 'react';
 import {FilterInCatalogPage} from './FilterInCatalogPage/FilterInCatalogPage.jsx';
-import {ProductCards} from '../productCard/ProductCards.jsx';
+import {CatalogContentInCatalogPage} from './CatalogContentInCatalogPage/CatalogContentInCatalogPage.jsx';
 
 export function MainCatalog ({
-  products
+  products,
+  searchValue
 }){
+  //console.log(category);
   const allCategory = groupAllCategory(products);
-  //console.log(allCategory);
+
+  const defaultFilters = {
+    priceFrom : 0,
+    priceTo : 10000,
+    brands : []
+  };
+
+  const [filters, setFilters] = useState(defaultFilters);
+  const [priceFromFl, setPriceFromFl] = useState(0);
+  const [priceToFl, setPriceToFl] = useState(10000);
+  const [brandFl, setBrandFl] = useState([]);
+  
 
   return(
     <div className="catalogAllCtPg">
 
       <FilterInCatalogPage
         allCategory={allCategory}
+        filters={filters}
+        setFilters={setFilters}
       />
 
-      <div className="showSomeProd">
-        <ProductCards
-          category={allCategory['mens-shoes']}
-        />
-      </div>
+      <CatalogContentInCatalogPage
+        allCategory={allCategory}
+        filters={filters}
+        setFilters={setFilters}
+        searchValue={searchValue}
+      />
       
     </div>
   );

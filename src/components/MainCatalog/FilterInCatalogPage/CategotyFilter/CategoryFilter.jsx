@@ -1,5 +1,7 @@
 import {en} from "../../../../translations/indexEn";
 
+import {Link} from "react-router-dom";
+
 export function CategoryFilter (){
   return(
     <nav className="selectFilter">
@@ -13,10 +15,13 @@ export function CategoryFilter (){
         {
           en.catalog.categories.map((el, i) => {
             return(
-              <p key={i}
+              <Link
+                key={i}
+                to={`/catalog/${el.value}`}
+                className="linksCategory"
               >
                 {el.title}
-              </p>
+              </Link>
             );
           })
         }

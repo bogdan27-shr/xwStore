@@ -1,5 +1,3 @@
-//import '../test-watch.js';
-
 import './styles/index.scss';
 
 import {useState, useEffect} from 'react';
@@ -53,6 +51,15 @@ export function App(){
   
           <Route
             path='/catalog'
+            element={
+              <CatalogPage
+                products={products}
+                searchValue={searchValue}
+              />
+            }
+          />
+          <Route
+            path='/catalog/:category'
             element={
               <CatalogPage
                 products={products}

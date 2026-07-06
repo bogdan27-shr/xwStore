@@ -2,6 +2,7 @@ import './catalogPage.scss';
 
 import {en} from '../../translations/indexEn.js';
 
+import {useParams} from 'react-router-dom';
 import {TopNav} from '../../components/TopNav/TopNav.jsx';
 import {MainCatalog} from '../../components/MainCatalog/MainCatalog.jsx';
 
@@ -9,6 +10,8 @@ export function CatalogPage ({
   products,
   searchValue
 }){
+  const {category} = useParams();
+
   return (
     <div className="contForCatalog">
       <TopNav
@@ -26,6 +29,7 @@ export function CatalogPage ({
       
       <MainCatalog
         products={products}
+        searchValue={searchValue}
       />
     </div>
   );

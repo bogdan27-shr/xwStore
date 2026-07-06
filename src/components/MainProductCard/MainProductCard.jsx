@@ -7,7 +7,7 @@ import {MainInfoCard} from './MainInfoCard/MainInfoCard.jsx';
 export function MainProductCard ({
   oneProduct
 }){
-  console.log(oneProduct);
+  //console.log(oneProduct);
 
   let [currentImg, setCurrentImg] = useState(0);
 

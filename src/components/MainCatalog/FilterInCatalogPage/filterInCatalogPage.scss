@@ -7,7 +7,7 @@
 }
 
 .filterInCatalog{
-  width: 370px;
+  min-width: 276px;
   gap: 30px;
 
   h4.titleFilter{
@@ -26,13 +26,16 @@
     .selectPrice{
       margin-top: 21px;
     }
+    
     .selectCategory{
       margin-top: 21px;
       gap: 10px;
       max-height: 247px;
       overflow-y: scroll;
       
-      p{
+      .linksCategory,
+      p,
+      label[id^="labCheck"]{
         font-family: 'rfDewiSemiBold';
         color: #20282F;
         font-size: 14px;
@@ -40,6 +43,52 @@
         margin: 0;
         display: inline-block;
         cursor: pointer;
+        text-decoration: none
+      }
+
+      .contForCheckBox{
+        @include mainStyle.flex-center;
+        justify-content: start;
+        gap: 10px;
+
+        input[id^="check"]{
+          appearance: none;
+          width: 23px;
+          height: 23px;
+          border: none;
+          border-radius: 3px;
+          background-color: #F8FAFB;
+          cursor: pointer;
+          position: relative;
+          transition: all 200ms ease;
+
+          &::after{
+           content: '';
+           position: absolute;
+           width: 9px;
+           height: 6px;
+           left: 50%;
+           top: 50%;
+           transform:translate(-50%, -55%) scaleX(-1) rotate(45deg);
+           border: solid #ffffff;
+           border-width: 0 2px 2px 0;
+           opacity: 0;
+           transition: all .2s ease;
+          }
+          &:checked::after{
+            opacity: 1;
+          }
+          &:checked{
+            background-color: var(--blue);
+          }
+        }
+
+        label[id^="labCheck"]{
+          font-family: 'rfDewiRegular';
+        }
+        label[id^="labCheck"].active{
+          font-family: 'rfDewiBold';
+        }
       }
     }
     .selectCategory::-webkit-scrollbar{
@@ -90,6 +139,47 @@
             -webkit-appearance: none;
             margin: 0;
           }
+        }
+      }
+    }
+
+    /* .contBtnReset{
+      @include mainStyle.flex-center;
+      padding: 13px 49px;
+
+      .linkBtnReset{
+        text-decoration: none;
+        font-family: 'rfDewiUltraBold';
+        font-size: 13px;
+        color: var(--black);
+        line-height: 20px;
+        @include mainStyle.flex-center;
+        justify-content: space-between;
+      }
+    } */
+    
+  }
+  
+  .selectBtnReset{
+    border: 2px solid #E6E7EB;
+
+    .linkBtnReset{
+      text-decoration: none;
+      font-family: 'rfDewiUltraBold';
+      font-size: 13px;
+      color: var(--black);
+      line-height: 20px;
+      @include mainStyle.flex-center;
+      padding: 13px 49px;
+
+      .btnResetFlText{
+        @include mainStyle.flex-center;
+        gap: 10px;
+
+        img{
+          margin-top: 1px;
+          width: 9px;
+          height: 9px;
         }
       }
     }

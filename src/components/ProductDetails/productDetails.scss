@@ -3,7 +3,8 @@
   margin-bottom: 100px;
 
   .navInDetails{
-    padding: 0 280px;
+   
+    margin: 0 auto;
     border-top: 1px solid #F4F5F9;
     border-bottom: 1px solid #F4F5F9;
 
@@ -16,6 +17,8 @@
       display: flex;
       gap: 50px;
       padding: 16px 0;
+      width: 1360px;
+      margin: 0 auto;
     }
     
     .detailsSom{
